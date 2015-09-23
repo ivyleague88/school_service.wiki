@@ -280,6 +280,7 @@ We use `gulp` for automation tasks. To run the task type the command `sudo gulp 
 
 The main `js` and `css` files are located at `public/dist`. All the templates, controllers, directives... will be processed and outputted to the `public/dist`
 
+By default, the dashboard server uses the port 3004. 
 
 
  
